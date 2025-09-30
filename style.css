@@ -17,7 +17,7 @@ body {
     border-radius: 15px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
     text-align: center;
-    max-width: 400px;
+    max-width: 600px;
 }
 
 /* Heading */
@@ -35,7 +35,7 @@ h1 {
     background-color: #ff6f61;
     color: white;
     border: none;
-    padding: 12px 20px;
+    padding: 5px px;
     margin: 8px;
     border-radius: 8px;
     cursor: pointer;
@@ -61,4 +61,59 @@ h1 {
 #end-time {
     font-size: 1.2rem;
     color: #555;
+}
+
+#egg-image {
+    margin-top: 15px;
+    border-radius: 10px;
+}
+/* Egg grid */
+.egg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.egg-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.egg-option img {
+  max-width: 100px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+/* Egg row layout */
+.egg-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.egg-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s ease;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+/* Egg image styling */
+.egg-option img {
+  max-width: 100px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Highlight when active */
+.egg-option.active {
+  box-shadow: 0 0 20px 5px #ff6f61;
+  transform: scale(1.05);
 }
